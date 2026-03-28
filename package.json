@@ -38,7 +38,7 @@
     "@hazeljs/auth": "latest",
     "@hazeljs/cache": "latest",
     "@hazeljs/config": "latest",
-    "@hazeljs/core": "file:../hazeljs/packages/core",
+    "@hazeljs/core": "latest",
     "@hazeljs/cron": "latest",
     "@hazeljs/discovery": "latest",
     "@hazeljs/flow": "latest",
